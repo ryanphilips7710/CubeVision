@@ -2,6 +2,9 @@
 
 **See It. Scan It. Solve It.** A guided webcam scanner and Rubik's Cube solver built with React, OpenCV, FastAPI and Kociemba.
 
+https://github.com/user-attachments/assets/255e9ae5-8d79-4434-a5cb-8a19295082fe
+
+
 ## Current features
 
 - Guided U, R, F, D, L, B face capture. Browser capture is cropped to the visible square guide after accounting for `object-fit: cover` offsets; the video is not mirrored.
